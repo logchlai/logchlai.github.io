@@ -521,11 +521,16 @@ Clients can count on us to deliver consistent results.</p>
                         // Initialize the map and set its view to your chosen coordinates and zoom level
                         const map = L.map('map').setView([23.765, 112.269], 7); // Hong Kong coords
                         // Add OpenStreetMap tiles
-			L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png', {
-  				attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/">CARTO</a>',
-  				subdomains: 'abcd',
-  				maxZoom: 20
-			}).addTo(map);
+
+			// OpenStreetMap tiles
+			L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+				attribution: '&copy; OpenStreetMap contributors', maxZoom: 19  }).addTo(map);
+				
+			//L.tileLayer('https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}.png', {
+  			//	attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors &copy; <a href="https://carto.com/">CARTO</a>',
+  			//	subdomains: 'abcd',
+  			//	maxZoom: 20
+			//}).addTo(map);
                         //L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
                         //	attribution: '&copy; OpenStreetMap contributors'
   			//}).addTo(map);
