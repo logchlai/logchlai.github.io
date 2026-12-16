@@ -51,6 +51,14 @@ git push origin main
 
 Both this repo and the workspace repo are solo-maintained, so committing straight to `main` is the normal workflow; the general feature-branch rule does not apply.
 
+On a fresh machine, configure a git identity and `gh auth login` first (see `../HANDOFF.md`), otherwise the commit fails or the push is rejected. Confirm the publish afterwards:
+
+```powershell
+gh api repos/logchlai/logchlai.github.io/pages/builds/latest --jq .status   # built
+```
+
+Then fetch the page you changed and check it is actually served.
+
 ## Related files
 
 - `../AGENTS.md` — workspace layout, new-design conventions, deploy flow.
